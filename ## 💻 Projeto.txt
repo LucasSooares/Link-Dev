@@ -1,0 +1,24 @@
+## 💻 Projeto
+
+O DevLinks é um agregador de links para usar como cartão de visitas online.
+
+
+Quadrado e curto
+
+#container {
+    width: 360px;
+    margin: 56px auto 0px;
+    padding: 0 24px;
+
+Ctnl + f=
+border-radius: 8px;
+
+Redendo e longo
+
+  width: 100%;
+  max-width: 588px;
+  margin: 56px auto 0px;
+  padding: 0 24px;
+
+Ctnl + f=
+border-radius: 50px;
